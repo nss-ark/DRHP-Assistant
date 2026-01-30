@@ -1,0 +1,688 @@
+{
+    "version": "1.0",
+    "macro_sectors": [
+        {
+            "id": "financial_services",
+            "name": "Financial Services",
+            "sectors": [
+                {
+                    "id": "banking",
+                    "name": "Banking",
+                    "industries": [
+                        {
+                            "id": "private_bank",
+                            "name": "Private Sector Banks"
+                        },
+                        {
+                            "id": "public_bank",
+                            "name": "Public Sector Banks"
+                        },
+                        {
+                            "id": "small_finance",
+                            "name": "Small Finance Banks"
+                        }
+                    ]
+                },
+                {
+                    "id": "nbfc",
+                    "name": "Non-Banking Financial Companies",
+                    "industries": [
+                        {
+                            "id": "housing_finance",
+                            "name": "Housing Finance"
+                        },
+                        {
+                            "id": "vehicle_finance",
+                            "name": "Vehicle Finance"
+                        },
+                        {
+                            "id": "microfinance",
+                            "name": "Microfinance"
+                        },
+                        {
+                            "id": "gold_loan",
+                            "name": "Gold Loan"
+                        },
+                        {
+                            "id": "consumer_finance",
+                            "name": "Consumer Finance"
+                        },
+                        {
+                            "id": "sme_lending",
+                            "name": "SME/MSME Lending"
+                        }
+                    ]
+                },
+                {
+                    "id": "insurance",
+                    "name": "Insurance",
+                    "industries": [
+                        {
+                            "id": "life_insurance",
+                            "name": "Life Insurance"
+                        },
+                        {
+                            "id": "health_insurance",
+                            "name": "Health Insurance"
+                        },
+                        {
+                            "id": "general_insurance",
+                            "name": "General Insurance"
+                        }
+                    ]
+                },
+                {
+                    "id": "capital_markets",
+                    "name": "Capital Markets",
+                    "industries": [
+                        {
+                            "id": "broking",
+                            "name": "Stock Broking"
+                        },
+                        {
+                            "id": "asset_management",
+                            "name": "Asset Management"
+                        },
+                        {
+                            "id": "wealth_management",
+                            "name": "Wealth Management"
+                        },
+                        {
+                            "id": "investment_banking",
+                            "name": "Investment Banking"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "technology",
+            "name": "Technology",
+            "sectors": [
+                {
+                    "id": "software",
+                    "name": "Software & IT Services",
+                    "industries": [
+                        {
+                            "id": "it_services",
+                            "name": "IT Services & Consulting"
+                        },
+                        {
+                            "id": "saas",
+                            "name": "SaaS / Cloud Software"
+                        },
+                        {
+                            "id": "enterprise_software",
+                            "name": "Enterprise Software"
+                        },
+                        {
+                            "id": "product_engineering",
+                            "name": "Product Engineering"
+                        }
+                    ]
+                },
+                {
+                    "id": "fintech",
+                    "name": "Fintech",
+                    "industries": [
+                        {
+                            "id": "payments",
+                            "name": "Payments & Digital Banking"
+                        },
+                        {
+                            "id": "lending_platform",
+                            "name": "Lending Platforms"
+                        },
+                        {
+                            "id": "insurtech",
+                            "name": "Insurtech"
+                        },
+                        {
+                            "id": "wealthtech",
+                            "name": "Wealthtech"
+                        }
+                    ]
+                },
+                {
+                    "id": "ecommerce",
+                    "name": "E-commerce & Internet",
+                    "industries": [
+                        {
+                            "id": "marketplace",
+                            "name": "Marketplace"
+                        },
+                        {
+                            "id": "quick_commerce",
+                            "name": "Quick Commerce"
+                        },
+                        {
+                            "id": "food_delivery",
+                            "name": "Food Delivery"
+                        },
+                        {
+                            "id": "travel_tech",
+                            "name": "Travel & Hospitality Tech"
+                        },
+                        {
+                            "id": "edtech",
+                            "name": "EdTech"
+                        },
+                        {
+                            "id": "healthtech",
+                            "name": "HealthTech"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "manufacturing",
+            "name": "Manufacturing",
+            "sectors": [
+                {
+                    "id": "automotive",
+                    "name": "Automotive",
+                    "industries": [
+                        {
+                            "id": "auto_oem",
+                            "name": "Auto OEM"
+                        },
+                        {
+                            "id": "auto_ancillary",
+                            "name": "Auto Ancillary"
+                        },
+                        {
+                            "id": "ev",
+                            "name": "Electric Vehicles"
+                        },
+                        {
+                            "id": "two_wheeler",
+                            "name": "Two-Wheeler"
+                        }
+                    ]
+                },
+                {
+                    "id": "capital_goods",
+                    "name": "Capital Goods & Engineering",
+                    "industries": [
+                        {
+                            "id": "industrial_machinery",
+                            "name": "Industrial Machinery"
+                        },
+                        {
+                            "id": "electrical_equipment",
+                            "name": "Electrical Equipment"
+                        },
+                        {
+                            "id": "defence_manufacturing",
+                            "name": "Defence Manufacturing"
+                        },
+                        {
+                            "id": "aerospace",
+                            "name": "Aerospace"
+                        }
+                    ]
+                },
+                {
+                    "id": "chemicals",
+                    "name": "Chemicals",
+                    "industries": [
+                        {
+                            "id": "specialty_chemicals",
+                            "name": "Specialty Chemicals"
+                        },
+                        {
+                            "id": "agrochemicals",
+                            "name": "Agrochemicals"
+                        },
+                        {
+                            "id": "petrochemicals",
+                            "name": "Petrochemicals"
+                        },
+                        {
+                            "id": "paints",
+                            "name": "Paints & Coatings"
+                        }
+                    ]
+                },
+                {
+                    "id": "metals",
+                    "name": "Metals & Mining",
+                    "industries": [
+                        {
+                            "id": "steel",
+                            "name": "Steel"
+                        },
+                        {
+                            "id": "aluminium",
+                            "name": "Aluminium"
+                        },
+                        {
+                            "id": "copper",
+                            "name": "Copper"
+                        },
+                        {
+                            "id": "mining",
+                            "name": "Mining"
+                        }
+                    ]
+                },
+                {
+                    "id": "textiles",
+                    "name": "Textiles & Apparel",
+                    "industries": [
+                        {
+                            "id": "yarn_fabric",
+                            "name": "Yarn & Fabric"
+                        },
+                        {
+                            "id": "garments",
+                            "name": "Garments"
+                        },
+                        {
+                            "id": "home_textiles",
+                            "name": "Home Textiles"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "healthcare",
+            "name": "Healthcare",
+            "sectors": [
+                {
+                    "id": "pharma",
+                    "name": "Pharmaceuticals",
+                    "industries": [
+                        {
+                            "id": "formulations",
+                            "name": "Formulations"
+                        },
+                        {
+                            "id": "api",
+                            "name": "API / Bulk Drugs"
+                        },
+                        {
+                            "id": "cdmo",
+                            "name": "CDMO / Contract Manufacturing"
+                        },
+                        {
+                            "id": "biotech",
+                            "name": "Biotechnology"
+                        }
+                    ]
+                },
+                {
+                    "id": "healthcare_services",
+                    "name": "Healthcare Services",
+                    "industries": [
+                        {
+                            "id": "hospitals",
+                            "name": "Hospitals"
+                        },
+                        {
+                            "id": "diagnostics",
+                            "name": "Diagnostics"
+                        },
+                        {
+                            "id": "dental",
+                            "name": "Dental Care"
+                        },
+                        {
+                            "id": "eye_care",
+                            "name": "Eye Care"
+                        }
+                    ]
+                },
+                {
+                    "id": "medical_devices",
+                    "name": "Medical Devices",
+                    "industries": [
+                        {
+                            "id": "surgical",
+                            "name": "Surgical Equipment"
+                        },
+                        {
+                            "id": "diagnostic_equipment",
+                            "name": "Diagnostic Equipment"
+                        },
+                        {
+                            "id": "consumables",
+                            "name": "Medical Consumables"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "consumer",
+            "name": "Consumer",
+            "sectors": [
+                {
+                    "id": "fmcg",
+                    "name": "FMCG",
+                    "industries": [
+                        {
+                            "id": "food_beverages",
+                            "name": "Food & Beverages"
+                        },
+                        {
+                            "id": "personal_care",
+                            "name": "Personal Care"
+                        },
+                        {
+                            "id": "household",
+                            "name": "Household Products"
+                        }
+                    ]
+                },
+                {
+                    "id": "retail",
+                    "name": "Retail",
+                    "industries": [
+                        {
+                            "id": "grocery_retail",
+                            "name": "Grocery Retail"
+                        },
+                        {
+                            "id": "fashion_retail",
+                            "name": "Fashion Retail"
+                        },
+                        {
+                            "id": "electronics_retail",
+                            "name": "Electronics Retail"
+                        },
+                        {
+                            "id": "jewellery_retail",
+                            "name": "Jewellery Retail"
+                        }
+                    ]
+                },
+                {
+                    "id": "consumer_durables",
+                    "name": "Consumer Durables",
+                    "industries": [
+                        {
+                            "id": "appliances",
+                            "name": "Home Appliances"
+                        },
+                        {
+                            "id": "electronics",
+                            "name": "Consumer Electronics"
+                        },
+                        {
+                            "id": "furniture",
+                            "name": "Furniture"
+                        }
+                    ]
+                },
+                {
+                    "id": "hospitality",
+                    "name": "Hospitality & Leisure",
+                    "industries": [
+                        {
+                            "id": "hotels",
+                            "name": "Hotels"
+                        },
+                        {
+                            "id": "restaurants",
+                            "name": "Restaurants & QSR"
+                        },
+                        {
+                            "id": "travel_services",
+                            "name": "Travel Services"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "infrastructure",
+            "name": "Infrastructure",
+            "sectors": [
+                {
+                    "id": "construction",
+                    "name": "Construction & Engineering",
+                    "industries": [
+                        {
+                            "id": "epc",
+                            "name": "EPC Contractors"
+                        },
+                        {
+                            "id": "roads_highways",
+                            "name": "Roads & Highways"
+                        },
+                        {
+                            "id": "railways",
+                            "name": "Railways"
+                        },
+                        {
+                            "id": "water_infra",
+                            "name": "Water Infrastructure"
+                        }
+                    ]
+                },
+                {
+                    "id": "real_estate",
+                    "name": "Real Estate",
+                    "industries": [
+                        {
+                            "id": "residential",
+                            "name": "Residential"
+                        },
+                        {
+                            "id": "commercial",
+                            "name": "Commercial"
+                        },
+                        {
+                            "id": "reits",
+                            "name": "REITs"
+                        },
+                        {
+                            "id": "coworking",
+                            "name": "Co-working Spaces"
+                        }
+                    ]
+                },
+                {
+                    "id": "logistics",
+                    "name": "Logistics & Warehousing",
+                    "industries": [
+                        {
+                            "id": "freight",
+                            "name": "Freight & Transportation"
+                        },
+                        {
+                            "id": "warehousing",
+                            "name": "Warehousing"
+                        },
+                        {
+                            "id": "express_delivery",
+                            "name": "Express Delivery"
+                        },
+                        {
+                            "id": "cold_chain",
+                            "name": "Cold Chain"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "energy",
+            "name": "Energy",
+            "sectors": [
+                {
+                    "id": "power",
+                    "name": "Power",
+                    "industries": [
+                        {
+                            "id": "thermal",
+                            "name": "Thermal Power"
+                        },
+                        {
+                            "id": "renewable",
+                            "name": "Renewable Energy"
+                        },
+                        {
+                            "id": "solar",
+                            "name": "Solar"
+                        },
+                        {
+                            "id": "wind",
+                            "name": "Wind"
+                        },
+                        {
+                            "id": "power_transmission",
+                            "name": "Power Transmission"
+                        }
+                    ]
+                },
+                {
+                    "id": "oil_gas",
+                    "name": "Oil & Gas",
+                    "industries": [
+                        {
+                            "id": "exploration",
+                            "name": "Exploration & Production"
+                        },
+                        {
+                            "id": "refining",
+                            "name": "Refining"
+                        },
+                        {
+                            "id": "gas_distribution",
+                            "name": "Gas Distribution"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "agriculture",
+            "name": "Agriculture & Allied",
+            "sectors": [
+                {
+                    "id": "agri_inputs",
+                    "name": "Agricultural Inputs",
+                    "industries": [
+                        {
+                            "id": "seeds",
+                            "name": "Seeds"
+                        },
+                        {
+                            "id": "fertilizers",
+                            "name": "Fertilizers"
+                        },
+                        {
+                            "id": "crop_protection",
+                            "name": "Crop Protection"
+                        }
+                    ]
+                },
+                {
+                    "id": "agri_processing",
+                    "name": "Agri Processing",
+                    "industries": [
+                        {
+                            "id": "sugar",
+                            "name": "Sugar"
+                        },
+                        {
+                            "id": "edible_oil",
+                            "name": "Edible Oil"
+                        },
+                        {
+                            "id": "starch",
+                            "name": "Starch & Derivatives"
+                        },
+                        {
+                            "id": "ethanol",
+                            "name": "Ethanol / Biofuels"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "services",
+            "name": "Services",
+            "sectors": [
+                {
+                    "id": "business_services",
+                    "name": "Business Services",
+                    "industries": [
+                        {
+                            "id": "bpo",
+                            "name": "BPO / KPO"
+                        },
+                        {
+                            "id": "staffing",
+                            "name": "Staffing & HR"
+                        },
+                        {
+                            "id": "facility_management",
+                            "name": "Facility Management"
+                        },
+                        {
+                            "id": "security_services",
+                            "name": "Security Services"
+                        }
+                    ]
+                },
+                {
+                    "id": "media",
+                    "name": "Media & Entertainment",
+                    "industries": [
+                        {
+                            "id": "broadcasting",
+                            "name": "Broadcasting"
+                        },
+                        {
+                            "id": "digital_media",
+                            "name": "Digital Media"
+                        },
+                        {
+                            "id": "gaming",
+                            "name": "Gaming"
+                        },
+                        {
+                            "id": "advertising",
+                            "name": "Advertising"
+                        }
+                    ]
+                },
+                {
+                    "id": "education",
+                    "name": "Education",
+                    "industries": [
+                        {
+                            "id": "k12",
+                            "name": "K-12 Schools"
+                        },
+                        {
+                            "id": "higher_ed",
+                            "name": "Higher Education"
+                        },
+                        {
+                            "id": "test_prep",
+                            "name": "Test Prep & Coaching"
+                        },
+                        {
+                            "id": "vocational",
+                            "name": "Vocational Training"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "metadata": {
+        "based_on": "NSE Industry Classification + SEBI ICDR",
+        "last_updated": "2026-01-30",
+        "total_macro_sectors": 9,
+        "total_sectors": 32,
+        "total_industries": 120
+    }
+}

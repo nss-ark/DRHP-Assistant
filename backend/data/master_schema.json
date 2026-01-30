@@ -1,0 +1,237 @@
+{
+    "sections": [
+        {
+            "id": "section_1",
+            "title": "Section I: General Information",
+            "subsections": [
+                {
+                    "id": "1.1",
+                    "title": "Definitions and Abbreviations",
+                    "priority": 3
+                },
+                {
+                    "id": "1.2",
+                    "title": "Presentation of Financial Information",
+                    "priority": 3
+                },
+                {
+                    "id": "1.3",
+                    "title": "Forward Looking Statements",
+                    "priority": 3
+                },
+                {
+                    "id": "1.4",
+                    "title": "Industry and Market Data",
+                    "priority": 3
+                }
+            ]
+        },
+        {
+            "id": "section_2",
+            "title": "Section II: Risk Factors",
+            "subsections": [
+                {
+                    "id": "2.1",
+                    "title": "Risks Relating to Business",
+                    "priority": 2
+                },
+                {
+                    "id": "2.2",
+                    "title": "Risks Relating to Industry",
+                    "priority": 2
+                },
+                {
+                    "id": "2.3",
+                    "title": "Internal Risk Factors",
+                    "priority": 2
+                },
+                {
+                    "id": "2.4",
+                    "title": "External Risk Factors",
+                    "priority": 2
+                }
+            ]
+        },
+        {
+            "id": "section_3",
+            "title": "Section III: Introduction",
+            "subsections": [
+                {
+                    "id": "3.1",
+                    "title": "Summary of Offer Document",
+                    "priority": 2
+                },
+                {
+                    "id": "3.2",
+                    "title": "Summary of Financial Information",
+                    "priority": 2
+                },
+                {
+                    "id": "3.3",
+                    "title": "The Offer",
+                    "priority": 2
+                },
+                {
+                    "id": "3.4",
+                    "title": "General Information",
+                    "priority": 2
+                }
+            ]
+        },
+        {
+            "id": "section_4",
+            "title": "Section IV: About the Issuer Company",
+            "subsections": [
+                {
+                    "id": "4.1",
+                    "title": "Industry Overview",
+                    "priority": 2
+                },
+                {
+                    "id": "4.2",
+                    "title": "Our Business",
+                    "priority": 2
+                },
+                {
+                    "id": "4.3",
+                    "title": "Key Industry Regulations",
+                    "priority": 3
+                },
+                {
+                    "id": "4.4",
+                    "title": "History and Certain Corporate Matters",
+                    "priority": 1
+                },
+                {
+                    "id": "4.5",
+                    "title": "Our Subsidiaries and Associates",
+                    "priority": 2
+                },
+                {
+                    "id": "4.6",
+                    "title": "Our Management",
+                    "priority": 2
+                },
+                {
+                    "id": "4.7",
+                    "title": "Our Promoters and Promoter Group",
+                    "priority": 2
+                },
+                {
+                    "id": "4.8",
+                    "title": "Dividend Policy",
+                    "priority": 3
+                }
+            ]
+        },
+        {
+            "id": "section_5",
+            "title": "Section V: Financial Information",
+            "subsections": [
+                {
+                    "id": "5.1",
+                    "title": "Financial Statements",
+                    "priority": 2
+                },
+                {
+                    "id": "5.2",
+                    "title": "Capitalisation Statement",
+                    "priority": 2
+                },
+                {
+                    "id": "5.3",
+                    "title": "Financial Indebtedness",
+                    "priority": 2
+                },
+                {
+                    "id": "5.4",
+                    "title": "Management Discussion and Analysis",
+                    "priority": 2
+                }
+            ]
+        },
+        {
+            "id": "section_6",
+            "title": "Section VI: Legal and Other Information",
+            "subsections": [
+                {
+                    "id": "6.1",
+                    "title": "Outstanding Litigation and Material Developments",
+                    "priority": 2
+                },
+                {
+                    "id": "6.2",
+                    "title": "Government Approvals",
+                    "priority": 1
+                },
+                {
+                    "id": "6.3",
+                    "title": "Other Regulatory and Statutory Disclosures",
+                    "priority": 2
+                },
+                {
+                    "id": "6.4",
+                    "title": "Material Contracts and Documents",
+                    "priority": 2
+                }
+            ]
+        },
+        {
+            "id": "section_7",
+            "title": "Section VII: Offer Related Information",
+            "subsections": [
+                {
+                    "id": "7.1",
+                    "title": "Capital Structure",
+                    "priority": 1
+                },
+                {
+                    "id": "7.2",
+                    "title": "Objects of the Offer",
+                    "priority": 2
+                },
+                {
+                    "id": "7.3",
+                    "title": "Basis for Offer Price",
+                    "priority": 2
+                },
+                {
+                    "id": "7.4",
+                    "title": "Terms of the Offer",
+                    "priority": 2
+                },
+                {
+                    "id": "7.5",
+                    "title": "Offer Structure",
+                    "priority": 2
+                },
+                {
+                    "id": "7.6",
+                    "title": "Offer Procedure",
+                    "priority": 3
+                }
+            ]
+        },
+        {
+            "id": "section_8",
+            "title": "Section VIII: Description of Equity Shares",
+            "subsections": [
+                {
+                    "id": "8.1",
+                    "title": "Main Provisions of Articles of Association",
+                    "priority": 3
+                }
+            ]
+        }
+    ],
+    "priority_sections": [
+        "4.4",
+        "6.2",
+        "7.1"
+    ],
+    "metadata": {
+        "version": "1.0",
+        "based_on": "SEBI ICDR Schedule VI",
+        "last_updated": "2026-01-30"
+    }
+}

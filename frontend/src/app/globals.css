@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+:root {
+  --pane-a-width: 15%;
+  --pane-b-width: 35%;
+  --pane-c-width: 50%;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Status indicator colors */
+.status-empty {
+  @apply bg-red-500;
+}
+
+.status-in-progress {
+  @apply bg-yellow-500;
+}
+
+.status-completed {
+  @apply bg-green-500;
+}
+
+/* Entity highlights in snippets */
+.entity-org {
+  @apply bg-blue-500/30 text-blue-300 px-1 rounded;
+}
+
+.entity-money {
+  @apply bg-emerald-500/30 text-emerald-300 px-1 rounded;
+}
+
+.entity-date {
+  @apply bg-purple-500/30 text-purple-300 px-1 rounded;
+}
+
+.entity-person {
+  @apply bg-orange-500/30 text-orange-300 px-1 rounded;
+}
+
+.entity-law {
+  @apply bg-pink-500/30 text-pink-300 px-1 rounded;
+}
+
+/* Placeholder styling in editor */
+.placeholder {
+  @apply bg-amber-500/20 text-amber-300 px-2 py-0.5 rounded-md border border-amber-500/50 cursor-pointer hover:bg-amber-500/30 transition-colors;
+}
+
+/* Drag and drop styles */
+.dragging {
+  @apply opacity-50;
+}
+
+.drop-target {
+  @apply border-2 border-dashed border-blue-500 bg-blue-500/10;
+}
+
+/* Pane transitions */
+.pane {
+  @apply transition-all duration-200;
+}
+
+/* Glass morphism effect */
+.glass {
+  @apply bg-slate-900/80 backdrop-blur-xl border border-slate-700/50;
+}
+
+/* Snippet card hover */
+.snippet-card {
+  @apply bg-slate-800/50 border border-slate-700 rounded-lg p-4 cursor-grab hover:border-blue-500/50 hover:bg-slate-800 transition-all duration-200;
+}
+
+.snippet-card:active {
+  @apply cursor-grabbing;
+}
+
+/* Tree node styles */
+.tree-node {
+  @apply flex items-center gap-2 py-1.5 px-2 rounded-md hover:bg-slate-800 cursor-pointer transition-colors;
+}
+
+.tree-node.active {
+  @apply bg-blue-500/20 text-blue-300;
+}
+
+/* Filter chip */
+.filter-chip {
+  @apply px-3 py-1 rounded-full text-sm bg-slate-800 border border-slate-700 hover:border-blue-500 transition-colors cursor-pointer;
+}
+
+.filter-chip.active {
+  @apply bg-blue-500/20 border-blue-500 text-blue-300;
+}
